@@ -24,6 +24,8 @@
     - User read comments on ALL posts
     - User can create, update and delete their OWN comments on ALL posts
     - User can delete ANY comments on their OWN posts
+    - User can create and delete personal likes on ALL comments
+    - User can read likes on ALL comments
 
 # MVP Extras
 - User has a CRUD profile page
