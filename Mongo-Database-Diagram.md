@@ -16,13 +16,13 @@ original_id = Original_id()
 - Comments { Embedded In }
 - PostLikes { Embedded }
 
-## Comments: 
+## Comments:
   - User_id 
   - TimeStamp (Date)
   - Body (String)
   - CommentLikes { Embedded } 
 
-## PostLike: 
+## PostLike:
   - Like_id = like_id 
   - User_id
   - TimeStamp 
