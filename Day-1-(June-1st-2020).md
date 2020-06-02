@@ -4,7 +4,6 @@
 - Explored project code individually and as pairs afterwards
 - Draft diagram to understand the express framework and MVC structure
 
-<img width="640" alt="acebook_diagram_v1" src="https://user-images.githubusercontent.com/28805811/83504151-10bf4980-a4bc-11ea-9576-40acfdaee08b.png">
-
+![acebook_diagram_v1](https://user-images.githubusercontent.com/28805811/83504544-862b1a00-a4bc-11ea-8c7c-43d41fa068a6.jpeg)
 
 Resources:
