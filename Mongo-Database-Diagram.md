@@ -9,7 +9,7 @@ original_id = Original_id()
 - Password(encrypted) (String)
 - _id = original_id 
 
-## Posts: 
+## Posts:
 - User_id = original_id 
 - Body (String)
 - Timestamp (Date) 
