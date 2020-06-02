@@ -1,13 +1,13 @@
 ## Pages
 
 - Sign Up
-   - User can sign up with username, name, email and password
+   - User can sign up with first name, last name, email and password
 
 - Log In
   - User can log in
 
 - Edit Account
-  - User can edit account settings
+  - User can edit account settings (first name, last name, email, password)
     - User can add a profile picture
   - User can delete account
 
