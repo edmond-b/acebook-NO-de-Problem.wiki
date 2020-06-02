@@ -9,7 +9,8 @@ I would like to sign up with(firstName, lastName, email, password)
 ```
 As a user
 So I will be remembered
-I would like to log in```
+I would like to log in
+```
 ```
 As a User 
 So I can change my details
