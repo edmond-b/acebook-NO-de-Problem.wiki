@@ -32,7 +32,7 @@ original_id = Original_id()
   - User_id
   - TimeStamp 
 
-## Justification: 
+## Justification:
 
 Why we have embedded 'Comments', 'PostLikes' and 'CommentsLike': 
 - We will rarely need to find a 'Comment' or 'Like' out of context to a post or a comment 
