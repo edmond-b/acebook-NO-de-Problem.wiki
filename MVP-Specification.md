@@ -1,12 +1,18 @@
 ## Pages
-- User can sign up with username, name, email and password
-- User can log in
-- User can log out
-- User can edit account settings
-  - User can add a profile picture
-- User can delete account
+
+- Sign Up
+   - User can sign up with username, name, email and password
+
+- Log In
+  - User can log in
+
+- Edit Account
+  - User can edit account settings
+    - User can add a profile picture
+  - User can delete account
 
 - Newsfeed Single Page App:
+  - User can log out
   - Posts:
     - User can create, read, update and delete their OWN posts
     - User can create and delete their OWN likes on ALL posts
@@ -17,9 +23,16 @@
   - Comments:
     - User read comments on ALL posts
     - User can create, update and delete their OWN comments on ALL posts
-  - User can delete ANY comments on their OWN posts
-  - User can read comments on ALL posts
+    - User can delete ANY comments on their OWN posts
 
+# MVP Extras
+- User has a CRUD profile page
+- User can set their group
+- User can add friends
+- User can post photos
+- Mouseover pop up for users
+
+## Object Specification
 
 | object | attribute |
 | --- | --- |
@@ -38,10 +51,6 @@
 | | timePosted |
 | | likes |
 
-# MVP Extras
-- User has a CRUD profile page
-- User can set their group
-- User can add friends
 
 ## Acebook Themes
 
