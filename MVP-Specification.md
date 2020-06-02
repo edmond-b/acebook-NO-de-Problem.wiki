@@ -1,5 +1,3 @@
-# MVP Specification
-
 ## Pages
 - User can sign up with username, name, email and password
 - User can log in
