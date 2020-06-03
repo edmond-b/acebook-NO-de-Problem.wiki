@@ -104,11 +104,3 @@ As a user
 So I can see how many likes a comment has
 I wan't to see all the likes on a comment
 ``` 
-
- 
- 
-
- 
-   
-    
-   
