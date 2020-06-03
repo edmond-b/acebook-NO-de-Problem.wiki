@@ -11,6 +11,7 @@
 |         |_id |
 |         |#save()|
 |         |#constructor(JSON)|
+|         |.delete(JSON, callback)|
 |         |.find(JSON, callback) |
 
 |  Object |  Messages   |  
