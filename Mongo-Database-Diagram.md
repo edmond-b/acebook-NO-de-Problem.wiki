@@ -12,25 +12,25 @@ original_id = Original_id()
 ## Posts:
 - User_id = original_id 
 - Body (String)
-- Timestamp (Date) 
+- datePosted (Date) 
 - Comments { Embedded In }
 - PostLikes { Embedded }
 
 ## Comments:
   - User_id 
-  - TimeStamp (Date)
+  - datePosted (Date)
   - Body (String)
   - CommentLikes { Embedded } 
 
 ## PostLike:
   - Like_id = like_id 
   - User_id
-  - TimeStamp 
+  - datePosted 
 
 ## CommentLike: 
   - Like_id = like_id 
   - User_id
-  - TimeStamp 
+  - datePosted
 
 ## Justification:
 
