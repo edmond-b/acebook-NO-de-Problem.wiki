@@ -13,6 +13,8 @@ Domain Model Diagram on Express
 |         |#constructor(JSON)|
 |         |.find(JSON, callback) |
 
+|  Object |  Messages   |  
+|---------|-------------|
 |Post     |user_id|
 |         |body|
 |         |timestamp|
@@ -24,6 +26,9 @@ Domain Model Diagram on Express
 |         |.delete(JSON, callback)|
 |         |.find(JSON, callback) |
 
+
+|  Object |  Messages   |  
+|---------|-------------|
 |Comment  |user_id|
 |         |body|
 |         |timestamp|
@@ -34,6 +39,8 @@ Domain Model Diagram on Express
 |         |.delete(JSON, callback)|
 |         |.find(JSON, callback) |
 
+|  Object |  Messages   |  
+|---------|-------------|
 |Like     |user_id|
 |         |_id|
 |         |#save()|
