@@ -41,7 +41,7 @@
 | Post | body |
 | | creatorName |
 | | creatorProfilePicture |
-| | timePosted |
+| | datePosted |
 | | likes |
 | | comments |
 
@@ -50,7 +50,7 @@
 | Comment | body |
 | | creatorName |
 | | creatorProfilePicture |
-| | timePosted |
+| | datePosted |
 | | likes |
 
 
