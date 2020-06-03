@@ -1,6 +1,6 @@
-Diagram flow of an Ajax request 
+## Diagram flow of an Ajax request 
 
-Domain Model Diagram on Express
+## Domain Model Diagram on Express
 
 |  Object |  Messages   |  
 |---------|-------------|
