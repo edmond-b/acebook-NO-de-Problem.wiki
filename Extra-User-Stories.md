@@ -1,3 +1,16 @@
+Users
+
+```
+As a User 
+So I can change my details
+I would like to edit my account settings(firstName, lastName, email, password)
+```
+```
+As a user
+So people can see my lovely face
+I want to upload a profile picture
+```
+
 Newsfeed
 
 ```
