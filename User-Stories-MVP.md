@@ -11,16 +11,7 @@ As a user
 So I will be remembered
 I would like to log in
 ```
-```
-As a User 
-So I can change my details
-I would like to edit my account settings(firstName, lastName, email, password)
-```
-```
-As a user
-So people can see my lovely face
-I want to upload a profile picture
-```
+
 ```
 As a user
 so I can leave the site 
