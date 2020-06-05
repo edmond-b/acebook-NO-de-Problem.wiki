@@ -17,11 +17,7 @@ As a user
 so I can leave the site 
 I would like to log out
 ```
-```
-As a User
-So I can remove my account
-I would like to delete my account
-```
+
 
 Newsfeed:
 
