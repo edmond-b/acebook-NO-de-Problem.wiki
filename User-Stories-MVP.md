@@ -47,6 +47,16 @@ I would like to create a post
 ``` 
 ```
 As a user   
+So I see what people have to say about what people said
+I would like to see comments on posts
+```
+```
+As a user  
+So I can leave comments on peoples posts 
+I would like to create comments
+```
+```
+As a user   
 So I can remove unwanted my post
 I can delete my posts
 ```
@@ -69,16 +79,6 @@ I would like to see how man likes posts get
 As a user 
 So I can remove my love
 I would like to delete my likes from posts
-```
-```
-As a user   
-So I see what people have to say about what people said
-I would like to see comments on posts
-```
-```
-As a user  
-So I can leave comments on peoples posts 
-I would like to create comments
 ```
 ```
 As a user  
