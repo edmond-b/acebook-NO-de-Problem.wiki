@@ -10,6 +10,11 @@ As a user
 So people can see my lovely face
 I want to upload a profile picture
 ```
+```
+As a User
+So I can remove my account
+I would like to delete my account
+```
 
 Newsfeed
 
