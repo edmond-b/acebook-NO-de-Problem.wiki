@@ -39,11 +39,7 @@ As a user
 so can see what people are posting
 I would like to see everyone's posts with a creator name(ordered by newest)
 ```
-```
-As a user  
-So I can see peoples faces when they post
-I want to see a thumbnail of their profile pictures along side their post
-```
+
 ```
 As a user
 So I can tell people what I'm up to
@@ -104,3 +100,9 @@ As a user
 So I can see how many likes a comment has
 I wan't to see all the likes on a comment
 ``` 
+
+```
+As a user  
+So I can see peoples faces when they post
+I want to see a thumbnail of their profile pictures along side their post
+```
