@@ -19,8 +19,8 @@ Presentation Guidelines
 
 ## Documentation:
 - README
-- Wiki
-- Trello 
+- Wiki: for learnings, diagrams, MVP, domain and database modelling
+- Trello: for keeping track of tasks, assigning points
 
 ## What have we learnt
 - Highlighting technologies:
