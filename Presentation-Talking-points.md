@@ -1,0 +1,31 @@
+Presentation Guidelines
+
+## Demo: 
+- Log in without signing up
+- Sign up incorrectly - email that exists 
+- Sign up successfully
+- Log in correctly 
+- Show newsfeed 
+- Make Post 
+- Comment on Post 
+- Log out 
+- Log in as another user and make post or comment
+
+## A snapshot of your test coverage and quality:
+- Open the cypress interactive tests
+- Speak through index ?
+- Travis 
+- Show unit tests - jest 
+
+## Documentation:
+- README
+- Wiki
+- Trello 
+
+## What have we learnt
+- Highlighting technologies:
+  Node(express) / React 
+- The flow of the diagram
+- Skinnying up MVP
+- Running retro
+- 
