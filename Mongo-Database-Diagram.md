@@ -1,7 +1,3 @@
-# Mongo Database Diagram: 
-
-original_id = Original_id()
-
 ## User model: 
 | Model | Property |
 | --- | --- |
