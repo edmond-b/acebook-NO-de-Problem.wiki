@@ -9,6 +9,15 @@ original_id = Original_id()
 - Password(encrypted) (String)
 - _id = original_id 
 
+| Model | Property |
+| --- | --- |
+| | _id = original_id |
+| | firstName (String) |
+| | lastName (String) |
+| | Email (String) |
+| | Password(encrypted) (String) |
+| | profilePicture (Buffer) |
+
 ## Posts:
 - User_id = original_id 
 - Body (String)
