@@ -23,8 +23,12 @@ Presentation Guidelines
 - Trello: for keeping track of tasks, assigning points
 
 ## What have we learnt
-- Highlighting technologies:
-  Node(express) / React 
+- Ask for help after 1 hour
+- Console log when in doubt
+- Use REACT DOM inspector helper 
+- Make arguments readable (req/res --> request, response)
+
+- Highlighting technologies: Node(express) / React 
 - The flow of the diagram
 - Skinnying up MVP
 - Running retro
