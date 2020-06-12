@@ -1,1 +1,0 @@
-[Daily Learning](https://github.com/edmond-b/acebook-NO-de-Problem/wiki/Daily-Learning)
