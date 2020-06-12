@@ -1,0 +1,1 @@
+- [Day 1](https://github.com/edmond-b/acebook-NO-de-Problem/wiki/Day-01-(June-1st-2020)
