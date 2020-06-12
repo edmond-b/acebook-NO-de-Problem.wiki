@@ -28,4 +28,3 @@ Presentation Guidelines
 - The flow of the diagram
 - Skinnying up MVP
 - Running retro
-- 
